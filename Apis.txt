@@ -1,0 +1,8 @@
+Today in Space:
+https://api.nasa.gov/planetary/apod?api_key=pXBWMaB1uqoUkIUr8EBXA8ypOGvsvXYgMwCUICEe
+
+Launches:
+https://lldev.thespacedevs.com/2.3.0/launches/upcoming/?limit=10
+
+Plantes:
+https://solar-system-opendata-proxy.vercel.app/api/planets
